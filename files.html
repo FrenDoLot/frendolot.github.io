@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robots.txt и sitemap.xml: управление обходом сайта</title>
+  <meta name="description" content="Узнайте, как robots.txt задаёт правила обхода, чем sitemap.xml помогает роботу найти страницы и куда разместить оба файла, чтобы поисковик мог их прочитать.">
+  <link rel="canonical" href="https://frendolot.github.io/files.html">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">Веб-поиск</a>
+      <nav class="nav" aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="crawl.html">Обход и индекс</a><a href="files.html" aria-current="page">Служебные файлы</a><a href="queries.html">Поисковые запросы</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Robots.txt и sitemap.xml</h1>
+        <p class="lead">Два служебных файла помогают роботу понять правила обхода и обнаружить основные страницы.</p>
+        <a class="button" href="queries.html">Попробовать поисковые операторы</a>
+      </div>
+      <img src="images/files.png" width="800" height="544" alt="Две схемы документов обозначают правила обхода и список адресов">
+    </section>
+    <section class="content"><h2>Назначение файлов</h2><div class="grid"><section class="card"><h3>Правила обхода</h3><p>Файл <a href="robots.txt">robots.txt</a> содержит группы для роботов и пути, сканирование которых разрешено или ограничено.</p></section><section class="card"><h3>Карта сайта</h3><p>Файл <a href="sitemap.xml">sitemap.xml</a> перечисляет адреса страниц и может содержать даты их обновления.</p></section></div></section><details><summary>Влияет ли robots.txt на индексацию?</summary><p>Он регулирует доступ робота к содержимому. Адрес закрытой для обхода страницы всё равно может появиться в выдаче по внешним ссылкам. Наличие URL в карте сайта также не гарантирует его индексации.</p></details>
+  </main>
+  <footer class="footer">
+    <div class="wrap"><span>Учебный проект по веб-технологиям</span><a href="https://github.com/FrenDoLot/frendolot.github.io">Исходный код</a></div>
+  </footer>
+</body>
+</html>

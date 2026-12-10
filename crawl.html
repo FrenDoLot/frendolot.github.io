@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Краулинг и индексация сайтов: как работает веб-поиск</title>
+  <meta name="description" content="Разберитесь, как поисковый робот находит ссылки, что извлекает из HTML и как инвертированный индекс помогает быстро отбирать страницы по словам запроса.">
+  <link rel="canonical" href="https://frendolot.github.io/crawl.html">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">Веб-поиск</a>
+      <nav class="nav" aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="crawl.html" aria-current="page">Обход и индекс</a><a href="files.html">Служебные файлы</a><a href="queries.html">Поисковые запросы</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Краулинг и индексация сайтов</h1>
+        <p class="lead">Поисковая система сначала узнаёт о странице, затем решает, какую информацию о ней сохранить.</p>
+        <a class="button" href="files.html">Перейти к robots.txt и sitemap.xml</a>
+      </div>
+      <img src="images/crawl.png" width="800" height="544" alt="Узлы в виде веб-страниц показывают переход робота по ссылкам">
+    </section>
+    <section class="content"><h2>От ссылки до поискового индекса</h2><div class="grid"><section class="card"><h3>Обнаружение URL</h3><p>Робот получает адрес из ссылки на уже известной странице или из карты сайта.</p></section><section class="card"><h3>Анализ HTML</h3><p>Из страницы извлекаются текст, заголовки, ссылки и другая информация.</p></section><section class="card"><h3>Список документов</h3><p>В инвертированном индексе каждому термину соответствует список документов, в которых он встречается.</p></section></div></section><details><summary>Как выполняется запрос с AND?</summary><p>Система пересекает списки документов двух терминов и отбирает документы, присутствующие в обоих списках.</p></details>
+  </main>
+  <footer class="footer">
+    <div class="wrap"><span>Учебный проект по веб-технологиям</span><a href="https://github.com/FrenDoLot/frendolot.github.io">Исходный код</a></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поисковые операторы Google: site, intitle и filetype</title>
+  <meta name="description" content="Проверьте видимость сайта в Google с операторами site, intitle и filetype. Скопируйте готовые поисковые запросы и сравните выдачу для разных условий поиска.">
+  <link rel="canonical" href="https://frendolot.github.io/queries.html">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">Веб-поиск</a>
+      <nav class="nav" aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="crawl.html">Обход и индекс</a><a href="files.html">Служебные файлы</a><a href="queries.html" aria-current="page">Поисковые запросы</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Поисковые операторы Google</h1>
+        <p class="lead">Уточните поиск по сайту, заголовку страницы или типу файла. Готовые запросы можно скопировать.</p>
+        <a class="button" href="#examples">К примерам запросов</a>
+      </div>
+      <img src="images/queries.png" width="800" height="544" alt="Строка поискового запроса и карточки результатов выдачи">
+    </section>
+    <section class="content" id="examples"><h2>Запросы для проверки сайта</h2><div class="query"><p><code>site:frendolot.github.io</code></p><button type="button" data-copy hidden aria-label="Скопировать запрос 1">Копировать</button></div><div class="query"><p><code>site:frendolot.github.io intitle:&quot;Как работают поисковые системы: от обхода до выдачи&quot;</code></p><button type="button" data-copy hidden aria-label="Скопировать запрос 2">Копировать</button></div><div class="query"><p><code>site:frendolot.github.io filetype:html</code></p><button type="button" data-copy hidden aria-label="Скопировать запрос 3">Копировать</button></div><div class="query"><p><code>site:frendolot.github.io -inurl:css -inurl:js</code></p><button type="button" data-copy hidden aria-label="Скопировать запрос 4">Копировать</button></div><p class="status" id="copy-status" aria-live="polite"></p><p>Выдача по site: может быть неполной. Наличие страницы в ней подтверждает, что адрес найден в данном поиске.</p></section>
+  </main>
+  <footer class="footer">
+    <div class="wrap"><span>Учебный проект по веб-технологиям</span><a href="https://github.com/FrenDoLot/frendolot.github.io">Исходный код</a></div>
+  </footer>
+</body>
+</html>
